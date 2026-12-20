@@ -1,0 +1,16 @@
+
+# Compiled executables
+*.exe
+*.out
+a.exe
+
+# Generated output
+output/
+cd_output*.txt
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
